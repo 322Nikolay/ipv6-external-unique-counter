@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+
+# PyCharm
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large test files
+big_input.txt
+big_output.txt
+input.txt
+output.txt
+
+# Images
+*.png
